@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>不滴消消乐</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>不滴消消乐</h1>
+    <p class="sub">原因 × 图片配对｜找出“溶液不滴”的正确原因</p>
+
+    <section class="status" aria-label="游戏状态">
+      <div class="pill">已匹配：<span id="matched">0</span>/5</div>
+      <div class="pill">尝试：<span id="tries">0</span> 次</div>
+      <div class="pill">状态：<span id="state">未开始</span></div>
+    </section>
+
+    <section class="game-board" id="board" aria-label="不滴消消乐游戏区"></section>
+
+    <section class="controls">
+      <button id="startBtn">开始游戏</button>
+      <p class="hint">先点一个方格，再点它对应的“原因/图片”。配对正确，两格一起消失。</p>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <div class="win">
+      <div class="emoji">🎉</div>
+      <h2>恭喜你挑战成功</h2>
+      <p>5组“溶液不滴”原因全部匹配完成！</p>
+      <button id="againBtn">再玩一次</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
